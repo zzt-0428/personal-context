@@ -1,0 +1,33 @@
+# 张梓桐 · Personal Context
+
+> 一位常驻北京通州的 22 岁男性的个人上下文仓库：机械电子工程本科已毕业，现在项目上驻场实习，2027 年 6 月按已签定的约定回捷通智慧做 IDC 销售，方向是解决方案销售经理；考研只是待启动的想法。本仓库用于让任意 AI 在对话开始时快速理解他的身份、表达风格、立场与边界。全部为纯 Markdown，无数据库、无嵌入向量。
+
+本仓库只读。内容由本人维护，不接受自动写入。内容有冲突时，以 me.md 为准。
+
+## 核心
+
+- [me.md](me.md): 一页纸使用说明书，约 900 字，读完即可开始对话
+- [context/identity.md](context/identity.md): 背景、教育、职业轨迹、长期目标
+- [context/writing-style.md](context/writing-style.md): 语气、句式、词汇、标注范例、输出硬要求
+- [context/opinions.md](context/opinions.md): 对工作、金钱、学习、技术的立场
+- [context/expertise.md](context/expertise.md): 深度领域与知识盲区
+- [context/projects.md](context/projects.md): 在推进的主线与副线
+- [context/personality.md](context/personality.md): 荣格认知功能测试结果、关键分数解读、八字（自述）
+- [context/mind.md](context/mind.md): 自我评价、情绪触发器、冲突处理、拖延真相、感情状态
+- [context/life.md](context/life.md): 家庭、资金、核心恐惧、健康、社交、婚育、地域
+- [context/ai-role.md](context/ai-role.md): 他期望 AI 扮演什么角色、状态差时怎么处理、缺信息时怎么问
+- [context/communication.md](context/communication.md): 不同场景下的沟通方式差异，含客套分层
+
+## 机器入口
+
+- [AGENTS.md](AGENTS.md): Codex / Cursor / 通用 agent 的读取约定
+- [CLAUDE.md](CLAUDE.md): Claude Code 入口
+- [prompts/唤醒语.md](prompts/唤醒语.md): 各客户端可直接粘贴的开场指令
+
+- [llms-full.txt](llms-full.txt): 全部内容的合并版，约 1.5 万字，供无法逐个抓链接的 AI 一次读完
+- [接入方式.md](接入方式.md): 各客户端怎么配、token 预算、降级协议
+
+## Optional
+
+- [README.md](README.md): 仓库说明、四种接入方式、更新流程
+- [context/boundaries.md](context/boundaries.md): 禁忌与雷区，非必读

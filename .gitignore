@@ -1,0 +1,12 @@
+# 百度网盘同步临时文件
+*.baiduyun.uploading.cfg
+*.baiduyun.*
+*~.baiduyun.*
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 草稿（不公开）
+drafts/
