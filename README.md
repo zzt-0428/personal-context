@@ -45,7 +45,7 @@ git clone https://github.com/zzt-0428/personal-context.git
 
 | 文件 | 内容 | 是否必读 |
 | --- | --- | --- |
-| `me.md` | 一页纸说明书，约 900 字 | 必读 |
+| `me.md` | 人格档案（自画像），约 2900 字 | 必读 |
 | `context/identity.md` | 背景、教育、职业、长期目标 | 按需 |
 | `context/writing-style.md` | 语气、句式、词汇、正反例、输出硬要求 | 推荐 |
 | `context/opinions.md` | 对工作、钱、学习、技术的立场 | 按需 |
@@ -57,7 +57,7 @@ git clone https://github.com/zzt-0428/personal-context.git
 | `context/ai-role.md` | AI 该扮演什么角色、怎么配合 | 推荐 |
 | `context/boundaries.md` | 禁忌与雷区 | 按需 |
 | `llms.txt` | 给 AI 的索引 | 入口 |
-| `llms-full.txt` | 全量合并版，约 1.5 万字 / 1 万 token | 一次性注入 |
+| `llms-full.txt` | 全量合并版，约 1.9 万字符 / 1.3 万 token | 一次性注入 |
 | `接入方式.md` | 各客户端怎么配、token 预算、降级协议 | 工具 |
 | `AGENTS.md` / `CLAUDE.md` | 机器入口约定 | 入口 |
 | `prompts/唤醒语.md` | 各客户端可粘贴的开场指令 | 工具 |
