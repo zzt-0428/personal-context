@@ -1,0 +1,48 @@
+name: repair-and-assemble
+
+on:
+  push:
+    paths:
+      - ".github/workflows/repair.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 修正转写错字
+        run: |
+          sed -i 's/会懋他/会怼他/g; s/互懋/互怼/g' context/ai-role.md context/writing-style.md
+          sed -i 's/棗多/梗多/g' context/communication.md
+          sed -i 's/自然焍/自然熄/g' context/opinions.md
+          sed -i 's/头脑风暂/头脑风暴/g' context/personality.md
+          sed -i 's/敷衙/敷衍/g' context/writing-style.md
+
+      - name: 重建 llms-full.txt
+        run: |
+          {
+            printf '# 张梓桐 · 完整个人上下文（llms-full）\n\n'
+            printf '> 本文件是 llms.txt 所索引全部内容的合并版，供无法逐个抓取链接的 AI 一次读完。\n'
+            for f in me.md context/identity.md context/personality.md context/mind.md context/life.md context/opinions.md context/expertise.md context/projects.md context/writing-style.md context/communication.md context/ai-role.md context/boundaries.md; do
+              printf '\n<!-- ===== %s ===== -->\n\n' "$f"
+              cat "$f"
+            done
+          } > llms-full.txt.tmp
+          mv llms-full.txt.tmp llms-full.txt
+
+      - name: 提交
+        run: |
+          git config user.name "llms-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "chore: 修正错字并重建 llms-full.txt"
+            git push
+          fi
